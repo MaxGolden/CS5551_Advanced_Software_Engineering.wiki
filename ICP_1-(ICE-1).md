@@ -6,42 +6,28 @@ Subteam member Name: John C Goza / ClassID:14 / TeamID: 13-1
 
 ## ICP-1
 ### a. GitHub desktop and Gitshell
-
-
+![2](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP1/Documentation/a1Github_Desktop.png)
+![2](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP1/Documentation/a2Git_Gui.png)
+![2](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP1/Documentation/a3Git_Bash.png)
 ### b. Zen Hub Plugin
-
+![2](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP1/Documentation/b4Zenhub.png)
 
 ### c. Creatly account
+![2](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP1/Documentation/c5Creatly.png)
 
 ### d. Web storm
+![2](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP1/Documentation/d6Webstorm.png)
 
 ### e. Android studio
+![2](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP1/Documentation/e8AndroidStudio.png)
 
 ### f. Brackets
+![2](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP1/Documentation/f7Brackets.png)
+
+![2](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP1/Documentation/f9Brackets_Extensions_Install.png)
 
 ### g. Ionic CLI
+![2](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP1/Documentation/g11ionic.png)
 
 ### h. Node and NPM
-
-
-
-1.Screenshot of the GitHub desktop
-![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/ICE1/Documentation/images/01GitHubDesktop.jpg)
-2.Screenshot of Zenhub plugin in your browser
-![2](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/ICE1/Documentation/images/02zenbub.jpg)
-3.Screenshots of all the installed IDEs
-![3](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/ICE1/Documentation/images/03Screenshot.png)
-![3](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/ICE1/Documentation/images/03Screenshot1.png)
-![3](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/ICE1/Documentation/images/03Screenshot2.png)
-4.Screenshot of installed sbt.
-![4](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/ICE1/Documentation/images/04Screenshot.png)
-![4](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/ICE1/Documentation/images/04Screenshot1.png)
-5.Screenshot of the below Task-
-Go to spark2.2.1/bin folder.
-Run the following command
-spark-shell
-![5](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/ICE1/Documentation/images/05Screenshot.png)
-6. Screenshot of the below task–Run the following command on your command prompt-python-V
-![6](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/ICE1/Documentation/images/06Screenshot.png)
-7.Screenshot of the following script to check the tensorflow installation-
-![7](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/ICE1/Documentation/images/07Screenshot.png)
+![2](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP1/Documentation/h10nodejs1.png)
