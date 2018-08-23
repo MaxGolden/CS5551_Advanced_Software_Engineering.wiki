@@ -5,10 +5,28 @@ Name: Hongkun Jin / StudentID 16220459 / ClassID: 20 / TeamID: 13-1
 Subteam member Name: John C Goza / ClassID:14 / TeamID: 13-1
 
 ## ICP-1
+### a. GitHub desktop and Gitshell
+
+
+### b. Zen Hub Plugin
+
+
+### c. Creatly account
+
+### d. Web storm
+
+### e. Android studio
+
+### f. Brackets
+
+### g. Ionic CLI
+
+### h. Node and NPM
+
+
 
 1.Screenshot of the GitHub desktop
 ![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/ICE1/Documentation/images/01GitHubDesktop.jpg)
-
 2.Screenshot of Zenhub plugin in your browser
 ![2](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/ICE1/Documentation/images/02zenbub.jpg)
 3.Screenshots of all the installed IDEs
