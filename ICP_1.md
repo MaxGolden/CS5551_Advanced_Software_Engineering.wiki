@@ -1,10 +1,10 @@
 # Welcome to Hongkun Jin Wiki ICE1(ICP1) page
 
-Name: Hongkun Jin / StudentID 16220459 / ClassID: 07 / TeamID: 3-2
+Name: Hongkun Jin / StudentID 16220459 / ClassID: 20 / TeamID: 13-1
 
-Subteam Partner Name: Mouqing Jin / ClassID:08 / TeamID: 3-2
+Subteam member Name: John C Goza / ClassID:14 / TeamID: 13-1
 
-## ICE-1
+## ICP-1
 
 1.Screenshot of the GitHub desktop
 ![1](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/ICE1/Documentation/images/01GitHubDesktop.jpg)
@@ -23,7 +23,7 @@ Go to spark2.2.1/bin folder.
 Run the following command
 spark-shell
 ![5](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/ICE1/Documentation/images/05Screenshot.png)
-6.Screenshot of the below task–Run the following command on your command prompt-python-V
+6. Screenshot of the below task–Run the following command on your command prompt-python-V
 ![6](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/ICE1/Documentation/images/06Screenshot.png)
 7.Screenshot of the following script to check the tensorflow installation-
 ![7](https://github.com/MaxGolden/5542BigDataAnalytics-Apps/blob/master/ICE1/Documentation/images/07Screenshot.png)
