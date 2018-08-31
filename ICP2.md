@@ -5,6 +5,7 @@ Name: Hongkun Jin / StudentID 16220459 / ClassID: 20 / TeamID: 13-1
 Subteam member Name: John C Goza / ClassID:14 / TeamID: 13-1
 
 ## ICP-2
+### Code Link: https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP2/Source/WeatherSearching/WS/WeatherS.html
 Create a single page application using the bootstrap framework
 
 ### 1. The page should have two text fields that take state code, for example, MO and city name: Kansas City
