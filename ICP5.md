@@ -10,9 +10,7 @@ Subteam member Name: John C Goza / ClassID:14 / TeamID: 13-1
 
 * Code Link: [ICP5](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/tree/master/ICP5/Source/AS_MainCode)
 
-* Video Link: [ICP5_Video](link)
-
-* YouTube Link: https://youtu.be/V_MHNZaDFog
+* YouTube Link: https://youtu.be/8fTkuWkpc4A
 
 
 
