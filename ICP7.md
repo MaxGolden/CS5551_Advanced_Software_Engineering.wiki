@@ -6,18 +6,17 @@ Subteam member Name: John C Goza / ClassID:14 / TeamID: 13-1
 ---
 ## ICP-7  Ionic App with Firebase
 
-* Code Link: [ICP7_Code_src](https://githu)
+* Code Link: [ICP7_Code_src](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/tree/master/ICP7/Source/src)
 
 * YouTube Link: 
 
-* Abdroid debug app link: 
 ---
 
 ## 1. Create your own firebase account enable authentication using email and password 
 
 ### Firebase account and authentication
 
-![1]()
+![1](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP7/Documentation/Screenshots/1a19.png)
 * This is my firebase account and condition of authentication.
 
 
@@ -53,7 +52,7 @@ async doSignup(user: User) {
 ```
 * And this is the how to sign up with the email and password.
 
-![2]()
+![2](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP7/Documentation/Screenshots/2email1.png)
 * The pic for using email and password to login.
 
 ### Authentication with Google account
@@ -91,7 +90,7 @@ doGoogleLogin(){
 ```
 * This code is how to login with Google account.
 
-![3]()
+![3](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP7/Documentation/Screenshots/3goodle1.png)
 * Pic of login with Google account.
 
 ## Save image to the user’s respective account by firebase storage
@@ -123,10 +122,10 @@ doGoogleLogin(){
 ```
 * I used the camera plugin to get picture from gallery and save to the firebase storage.
 
-![4]()
+![4](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP7/Documentation/Screenshots/4PIC3.png)
 * Select the pic from gallery
 
-![5]()
+![5](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP7/Documentation/Screenshots/5pic4.png)
 * Picture saved
 
 ---
