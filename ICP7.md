@@ -8,7 +8,7 @@ Subteam member Name: John C Goza / ClassID:14 / TeamID: 13-1
 
 * Code Link: [ICP7_Code_src](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/tree/master/ICP7/Source/src)
 
-* YouTube Link: 
+* YouTube Link: https://youtu.be/duHRNsZxBug
 
 ---
 
