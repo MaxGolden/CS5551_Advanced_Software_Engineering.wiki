@@ -7,10 +7,10 @@ Subteam member Name: John C Goza / ClassID:14 / TeamID: 13-1
 ## ICP9-NodeJS & MongoDB
 
 * Code Link: <br>
-[ICP9_Code_Hongkun_Jin](https://githu) <br>
+[ICP9_Code_Hongkun_Jin](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/tree/master/ICP9/Source/Hongkun_20) <br>
 
 
-* YouTube Link: 
+* YouTube Link: https://youtu.be/vaLLHWiDWCc
 
 ---
 
@@ -194,5 +194,4 @@ var searchDocument = function(db, data) {
 * And these are the results that displayed in console, which means these 3 students' major is `CS`.
 ---
 ## Thank you
----
 `Edited by Hongkun Jin (Max)`
