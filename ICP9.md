@@ -10,7 +10,7 @@ Subteam member Name: John C Goza / ClassID:14 / TeamID: 13-1
 [ICP9_Code_Hongkun_Jin](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/tree/master/ICP9/Source/Hongkun_20) <br>
 
 
-* YouTube Link: https://youtu.be/vaLLHWiDWCc
+* YouTube Link: https://youtu.be/_5rVewgSoRk
 
 ---
 
@@ -133,20 +133,32 @@ var insertDocument = function(db, data, callback) {
             </ul>
             <input type="submit" name="Submit" style="width:100%;" value="Submit"/>
 
-            <!--<b>"Search Results" <br> {{message}} </b>-->
+            <div ng-repeat="x in itemResults" class="weatherModule">
+                 {{x.results1}}
+            </div>
         </form>
 ```
 * This is another html code part for building  the search function.
+
 ![5](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP9/Documentation/Screenshots/5search1.png)
-* Only can search by major and results will show in the console
+* Only can search by major and results will show down there
 
 ```javascript
-    $scope.searchData = function(){
+$scope.searchData = function(){
         var name = $scope.formData.search2;
         var dataUp = { major: name };
         var req = $http.post('http://127.0.0.1:8081/search',dataUp);
-        req.success(function(err, doc) {
-            $scope.message = doc;
+        req.success(function(data) {
+            var myArray = [];
+            for (var i = 0; i < data.items.length; i++) {
+                FirstName = data.items[i].fname;
+                LastName = data.items[i].lname;
+                Email = data.items[i].email;
+                myArray.push({
+                    results1: "The result: "+" \n First Name: " + FirstName + "  \n Last Name: " + LastName + "  \n Email: " + Email + " \n =============================="
+                })
+            }
+            $scope.itemResults = myArray;
         });
         req.error(function(data) {
             alert( "failure message: " + JSON.stringify({data: data}));
@@ -156,41 +168,27 @@ var insertDocument = function(db, data, callback) {
 * Like the insert part, search part also use `http` post to connect to MongoDB.
 
 ```javascript
-app.post('/search', function (req, res) {
+app.post('/search', function (req, res, next) {
+    var resultArray = [];
     MongoClient.connect(url, function(err, db) {
-        if(err)
-        {
-            res.write("Failed, Error while connecting to Database");
-            res.end();
-        }
-        searchDocument(db, req.body, function() {
-            res.write("Successfully searched");
-            res.end();
+        assert.equal(null, err);
+        var cursor = db.collection('demoase').find(req.body);
+        cursor.forEach(function(doc, err) {
+            assert.equal(null, err);
+            resultArray.push(doc)
+        }, function () {
+            db.close();
+            res.send({items: resultArray});
         });
     });
 });
-var searchDocument = function(db, data) {
-    var cursor = db.collection('demoase').find(data);
-    cursor.each(function(err,doc) {
-        assert.equal(err,null);
-        if(doc != null)
-        {
-            console.log("===========Search Results=========");
-            console.log("First Name: " + doc.fname);
-            console.log("Last Name: " + doc.lname);
-            console.log("Email: " + doc.email);
-            console.log("Course: " + doc.course);
-            return doc;
-        }
-    });
-};
 ```
 * And, this the how to build `/search` part by using Node
 
 ![6](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP9/Documentation/Screenshots/6sample.png)
 * Sample: I search the keyword `CS` for searching in the database
 
-![7](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP9/Documentation/Screenshots/7results.png)
+![7](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP9/Documentation/Screenshots/11.png)
 * And these are the results that displayed in console, which means these 3 students' major is `CS`.
 ---
 ## Thank you
