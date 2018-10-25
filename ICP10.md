@@ -7,10 +7,10 @@ Subteam member Name: John C Goza / ClassID:14 / TeamID: 13-1
 ## ICP10-Make changes to Heroku app:
 
 * Code Link: <br>
-[ICP10_Code_Hongkun_Jin](https://githu) <br>
+[ICP10_Code_Hongkun_Jin](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/tree/master/ICP10/Source/Hongkun_20/HerokuIcp10) <br>
 
 
-* YouTube Link: 
+* YouTube Link: https://youtu.be/d82qZnHgsG4
 
 ---
 
@@ -100,7 +100,7 @@ app.listen(port, function() {
 })
 
 ```
-* The code is for dealing with the request from html and as a server by local or heroku
+* The code is for dealing with the request from HTML and as a server by local or Heroku
 
 
 ```
