@@ -10,7 +10,8 @@ Subteam member Name: John C Goza / ClassID:14 / TeamID: 13-1
 [ICP10_Code_Hongkun_Jin](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/tree/master/ICP10/Source/Hongkun_20/HerokuIcp10) <br>
 
 
-* YouTube Link: https://youtu.be/d82qZnHgsG4
+* YouTube Link: <br>
+https://youtu.be/d82qZnHgsG4
 
 ---
 
@@ -60,7 +61,7 @@ Subteam member Name: John C Goza / ClassID:14 / TeamID: 13-1
 
 ```javascript
 // `https://ase5551-icp10.herokuapp.com/server` can be change to `localhost` to deploy in local
-var handler = $http.get("https://ase5551-icp10.herokuapp.com/server", placeEntered);
+var handler = $http.get("https://ase5551-icp10.herokuapp.com/server", {params: {name: placeEntered}});
                 handler.success(function (data) {
                     if (data != null && data.items != null) {
                         for (var i = 0; i < 3; i++) {
@@ -85,10 +86,19 @@ var express = require('express')
 var app = express();
 var cors = require('cors');
 var request = require('request')
+var bodyParser = require("body-parser");
 var port = process.env.PORT || 8080;
 app.use(cors());
+app.use(bodyParser.json());
+app.use(bodyParser.urlencoded({ extended: true }));
+app.use(express.static(__dirname + '/public'));
+app.get('/', function(req, res) {
+	res.render('index');
+})
+
 app.get('/server', function(req, res) {
-	request("http://api.walmartlabs.com/v1/search?apiKey=vwtzj6yrpv53yrp62squshbm&lsPublisherId={Your%20LinkShare%20Publisher%20Id}&query=" + req.body , function (error, response, body) {
+	var url = 'http://api.walmartlabs.com/v1/search?apiKey=vwtzj6yrpv53yrp62squshbm&lsPublisherId={Your%20LinkShare%20Publisher%20Id}&query=' + req.query.name
+	request(url, function (error,response, body) {
 	if(error){
 		return console.log("Error: ", error)
 	}
@@ -112,13 +122,14 @@ $ git push heroku master
 ```
 * Then type `heroku open` the server will start
 
-![2](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP10/Documentation/Screenshots/2serve.png)
-* The server starts and it shows `Cannot GET /`, because I set the server at `/server` 
+![1-1](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP10/Documentation/Screenshots/1-1.png)
+* The server starts and it shows `The main page of my webservice`, also I set the server at `/server` 
 
-
-![3](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP10/Documentation/Screenshots/3get.png)
+![1-2](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP10/Documentation/Screenshots/1-2.png)
 * The request URL is `https://ase5551-icp10.herokuapp.com/server`
 
+![1-3](https://github.com/MaxGolden/CS5551_Advanced_Software_Engineering/blob/master/ICP10/Documentation/Screenshots/1-3.png)
+* Another search by the server
 ---
 ## Thank you
 ---
